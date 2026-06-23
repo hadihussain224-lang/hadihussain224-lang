@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Hadi 👋
 
-<!--
-**hadihussain224-lang/hadihussain224-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and data analyst who builds things end-to-end —
+from raw data pipelines to polished, decision-ready dashboards.
 
-Here are some ideas to get you started:
+## 🛠 Skills & tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python · R · SQL  
+**Analytics & BI:** Power BI · Tableau · Excel  
+**Data:** ETL pipelines · data modeling · statistical analysis  
+**Dev:** Full-stack web development
+
+## 📫 Get in touch
+
+[https://www.linkedin.com/in/muhammad-hadi-hussain-/](#) · [hadihussain224@gmail.com](#)
